@@ -1,0 +1,1 @@
+Place original FAOSTAT, REMdb and LexisNexis exports here for upstream processing. They are not required for estimation from the included analysis dataset. See `docs/data_acquisition.md`. Raw files are excluded by `.gitignore`.

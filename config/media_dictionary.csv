@@ -1,0 +1,115 @@
+category,term,match
+anchor,chernobyl,word
+anchor,reactor,word
+anchor,nuclear power,phrase
+anchor,nuclear plant,phrase
+anchor,atomic energy,phrase
+anchor,radioactive,word
+anchor,radioactivity,word
+anchor,nuclear accident,phrase
+anchor,nuclear leak,phrase
+anchor,nuclear incident,phrase
+anchor,meltdown,word
+anchor,reprocessing,word
+anchor,uranium,word
+anchor,plutonium,word
+anchor,spent fuel,phrase
+anchor,nuclear waste,phrase
+anchor,caesium,word
+anchor,cesium,word
+anchor,iodine-131,word
+anchor,i-131,word
+anchor,cs-137,word
+anchor,radiation leak,phrase
+generic,fallout,word
+generic,contamination,word
+generic,radiation,word
+generic,radioactive,word
+generic,leak,word
+context,nuclear,word
+context,reactor,word
+context,chernobyl,word
+context,atomic,word
+context,plant,word
+context,uranium,word
+context,plutonium,word
+context,waste,word
+context,fuel,word
+fear,fear,word
+fear,fears,word
+fear,feared,word
+fear,fearful,word
+fear,panic,word
+fear,panicked,word
+fear,panic-stricken,word
+fear,alarm,word
+fear,alarmed,word
+fear,terror,word
+fear,terrified,word
+fear,fright,word
+fear,frightened,word
+fear,scare,word
+fear,scared,word
+fear,danger,word
+fear,dangerous,word
+fear,threat,word
+fear,threatening,word
+fear,hazard,word
+fear,hazardous,word
+fear,unsafe,word
+fear,poisoned,word
+fear,poisoning,word
+fear,contaminated,word
+fear,contamination,word
+fear,tainted,word
+fear,lethal,word
+fear,deadly,word
+fear,radiation sickness,phrase
+fear,cancer risk,phrase
+fear,health risk,phrase
+fear,birth defects,phrase
+fear,mutations,word
+reassure,reassure,word
+reassure,reassured,word
+reassure,reassuring,word
+reassure,assure,word
+reassure,assured,word
+reassure,assurance,word
+reassure,allay,word
+reassure,allayed,word
+reassure,calm,word
+reassure,calmed,word
+reassure,calming,word
+reassure,safe,word
+reassure,safer,word
+reassure,safety,word
+reassure,harmless,word
+reassure,under control,phrase
+reassure,contained,word
+reassure,no risk,phrase
+reassure,low risk,phrase
+reassure,minimal risk,phrase
+reassure,negligible risk,phrase
+reassure,no danger,phrase
+reassure,not dangerous,phrase
+reassure,within limits,phrase
+reassure,below limits,phrase
+reassure,no evidence of,phrase
+reassure,no cause for alarm,phrase
+reassure,no need to worry,phrase
+uncertainty,uncertain,word
+uncertainty,uncertainty,word
+uncertainty,unknown,word
+uncertainty,not known,phrase
+uncertainty,unclear,word
+uncertainty,inconclusive,word
+uncertainty,cannot confirm,phrase
+uncertainty,could not confirm,phrase
+uncertainty,no data,phrase
+uncertainty,lack of data,phrase
+uncertainty,insufficient data,phrase
+uncertainty,doubt,word
+uncertainty,doubts,word
+uncertainty,disputed,word
+uncertainty,controversy,word
+uncertainty,conflicting reports,phrase

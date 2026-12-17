@@ -1,0 +1,8 @@
+source("config/settings.R")
+suppressPackageStartupMessages({library(dplyr); library(tidyr); library(readr); library(stringr)})
+for (f in sort(list.files("R", pattern = "[.]R$", full.names = TRUE))) source(f)
+p <- prepare_analysis(load_workbook())
+stopifnot(nrow(p) == 3780, n_distinct(p$cp) == 315, sum(!is.na(p$ln_prod_lag1)) == 3465)
+stopifnot(abs(mean(p$M) - 103375.667) < 0.001, abs(min(p$media_z) + 1.449778) < 0.00001)
+d <- read_dictionary()
+stopifnot(is_relevant("Chernobyl caused alarm", d), !is_relevant("Political fallout was discussed", d))

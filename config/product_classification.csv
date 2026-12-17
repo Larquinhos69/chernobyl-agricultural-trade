@@ -1,0 +1,64 @@
+item,classification,treat_hm
+Apples,low,0
+Apricots,low,0
+Asparagus,low,0
+Barley,low,0
+"Beer of barley, malted",low,0
+Butter of cow milk,high,1
+Cabbages,high,1
+Carrots and turnips,low,0
+Cheese from whole cow milk,high,1
+Cherries,low,0
+"Chillies and peppers, green (Capsicum spp. and Pimenta spp.)",low,0
+Cucumbers and gherkins,low,0
+Currants,high,1
+"Edible offal of cattle, fresh, chilled or frozen",high,1
+Fat of pigs,low,0
+"Game meat, fresh, chilled or frozen",high,1
+Grapes,low,0
+"Hen eggs in shell, fresh",low,0
+Hop cones,low,0
+"Horse meat, fresh or chilled",low,0
+Lettuce and chicory,high,1
+Maize (corn),low,0
+Margarine and shortening,low,0
+"Meat of cattle with the bone, fresh or chilled",low,0
+"Meat of chickens, fresh or chilled",low,0
+"Meat of ducks, fresh or chilled",low,0
+"Meat of rabbits and hares, fresh or chilled",low,0
+"Meat of sheep, fresh or chilled",high,1
+"Meat of turkeys, fresh or chilled",low,0
+Molasses,low,0
+Mushrooms and truffles,high,1
+Natural honey,low,0
+Oats,low,0
+Oil of linseed,low,0
+"Onions and shallots, dry (excluding dehydrated)",low,0
+"Other beans, green",low,0
+"Other oil seeds, n.e.c.",low,0
+"Other vegetables, fresh n.e.c.",low,0
+Peaches and nectarines,low,0
+Pears,low,0
+"Peas, dry",low,0
+"Peas, green",low,0
+Plums and sloes,low,0
+Poppy seed,low,0
+Potatoes,low,0
+Rape or colza seed,low,0
+"Rapeseed or canola oil, crude",low,0
+Raw cane or beet sugar (centrifugal only),low,0
+Raw milk of cattle,high,1
+Rye,low,0
+"Shorn wool, greasy, including fleece-washed shorn wool",low,0
+Skim milk and whey powder,high,1
+Sour cherries,low,0
+Spinach,high,1
+Strawberries,high,1
+Sunflower seed,low,0
+"Sunflower-seed oil, crude",low,0
+Tallow,low,0
+Tomatoes,low,0
+Unmanufactured tobacco,low,0
+"Walnuts, in shell",low,0
+Wheat,low,0
+Wine,low,0
