@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env
+*.pdf
+/data/raw/**
+!/data/raw/README.md
+/data/derived/**
+!/data/derived/.gitkeep
+/outputs/**
+!/outputs/.gitkeep
+renv/library/
+.DS_Store
